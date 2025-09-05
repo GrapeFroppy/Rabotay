@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class Main
+{
+ public static void main(String[] args) {
+     Scanner scanner = new Scanner(System.in);
+     System.out.print("Введите ваш возраст: ");
+     int age = scanner.nextInt();
+     scanner.nextLine();
+     System.out.print("Введите ваше имя: ");
+     String name = scanner.nextLine();
+     System.out.print("Введите любимую марку авто: ");
+     String marka = scanner.nextLine();
+     System.out.println("Имя: " + name);
+     System.out.println("Вам исполнится 100 в " + (100 - age + 2025) + " году!");
+     System.out.println(name + " любит марку авто: " + marka);
+ }
+}
